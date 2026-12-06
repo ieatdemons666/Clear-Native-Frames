@@ -308,7 +308,7 @@ Do not expect smooth 60 FPS. Do not expect a finished product. Expect to see the
 ## Credits
 
 - **Original `VIctory` project** — the foundation.
-- **`darner` fork** — the `write_half` fix for packed pixel-shader interpolants.
+- **fork** — the `write_half` fix for packed pixel-shader interpolants.
 - **Community testers** — everyone who reported VRAM leaks, blocky effects, and shader heap crashes.
 - **`larp` / `cnf` upstream** — the current codebase.
 
